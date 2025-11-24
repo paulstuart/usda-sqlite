@@ -1,0 +1,9 @@
+# unpacked data sources
+srcfiles
+
+# generated databases
+*.db
+
+# dev cruft
+*.bak
+*.gz

@@ -36,5 +36,6 @@ create view nutrition as
     Units, Tagname, NutrDesc, Num_Dec, SR_Order
    from food f
    LEFT OUTER JOIN nutrients n on n.NDB_No = f.NDB_No
+   LEFT OUTER JOIN weights w on w.NDB_No = f.NDB_No
 ;
 
